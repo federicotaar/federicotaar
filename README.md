@@ -16,8 +16,8 @@ I'm an IT student in Ferrara and the developer behind Fredrich Labs, where I bui
 <a href="https://github.com/federicotaar/VERSO"><picture><source media="(max-width: 640px)" srcset="assets/9-v4-card-verso-m.svg"><img src="assets/8-v4-card-verso.svg" alt="VERSO - synced lyrics for macOS, Ubuntu and Windows" width="100%"></picture></a>
 <sub>**Finished:** free and open source, no Spotify Premium needed - [all releases](https://github.com/federicotaar/VERSO/releases).</sub>
 
-<a href="https://github.com/federicotaar/atlas"><picture><source media="(max-width: 640px)" srcset="assets/v5/4-v5-card-atlas-m.svg"><img src="assets/v5/3-v5-card-atlas.svg" alt="ATLAS - personal intelligence system" width="100%"></picture></a>
-<sub>**In development:** phases 0-5 of 6 implemented and green in CI; connectors validated with synthetic fixtures.</sub>
+<a href="https://github.com/federicotaar/instinctt"><picture><source media="(max-width: 640px)" srcset="assets/v7/2-card-instinctt-m.svg"><img src="assets/v7/1-card-instinctt.svg" alt="Instinctt - local personal assistant that learns" width="100%"></picture></a>
+<sub>**In development:** v3.0.5 installers for Ubuntu, Windows and macOS in [releases](https://github.com/federicotaar/instinctt/releases); connectors (Google, GitHub, Home Assistant, Slack, Notion, Linear) are tested with simulated responses only, not yet with real accounts.</sub>
 
 <a href="https://github.com/federicotaar/Bool"><picture><source media="(max-width: 640px)" srcset="assets/v5/6-v5-card-bool-m.svg"><img src="assets/v5/5-v5-card-bool.svg" alt="Bool - iOS customization toolbox" width="100%"></picture></a>
 <sub>**Active:** unsigned IPA in [releases](https://github.com/federicotaar/Bool/releases), sideload with AltStore, SideStore or Sideloadly.</sub>
